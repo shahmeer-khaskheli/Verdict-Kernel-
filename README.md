@@ -1,9 +1,6 @@
-```markdown
 # EVIDRION (Verdict Kernel)
 
 > **A Mathematically Verified, `#![no_std]` Proof Kernel for High-Assurance Forensic Auditing & Zero-Trust Policy Verification.**
-
-```
 
 ---
 
@@ -117,7 +114,7 @@ The workspace includes comprehensive, deterministic test suites covering algebra
 
 ```bash
 # 1. Clone the repository
-git clone [https://github.com/shahmeerkhaskhely8-bot/Verdict-Kernel-.git](https://github.com/shahmeerkhaskhely8-bot/Verdict-Kernel-.git)
+git clone https://github.com/shahmeer-khaskheli/Verdict-Kernel-.git
 cd Verdict-Kernel-
 
 # 2. Compile and verify Coq formal proofs
@@ -154,7 +151,3 @@ We are actively open to institutional sponsorship, research grants, and foundati
 ## 📜 License
 
 Distributed under the MIT License or Apache 2.0 License.
-
-```
-
-```
